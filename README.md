@@ -3,7 +3,7 @@
 > Automatically mirrors trades from Gate.io's top leaderboard traders directly to your Binance Futures account in real time.
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python)
-![License](https://img.shields.io/badge/License-MIT-green)
+![License](https://github.com/haifaafridi/copybot-gateio-binance/blob/main/LICENSE)
 ![Status](https://img.shields.io/badge/Status-Active-brightgreen)
 
 ---
@@ -186,4 +186,4 @@ This software is provided for **educational purposes only**. Crypto futures trad
 
 ## License
 
-MIT License — see [LICENSE](LICENSE) for details.
+MIT License — see [https://github.com/haifaafridi/copybot-gateio-binance/blob/main/LICENSE](LICENSE) for details.
