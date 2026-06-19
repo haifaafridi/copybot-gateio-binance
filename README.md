@@ -3,7 +3,7 @@
 > Automatically mirrors trades from Gate.io's top leaderboard traders directly to your Binance Futures account in real time.
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python)
-![License](https://github.com/haifaafridi/copybot-gateio-binance/blob/main/LICENSE)
+![https://github.com/haifaafridi/copybot-gateio-binance/blob/main/LICENSE](https://img.shields.io/badge/License-MIT-green)
 ![Status](https://img.shields.io/badge/Status-Active-brightgreen)
 
 ---
