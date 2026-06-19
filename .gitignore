@@ -1,0 +1,29 @@
+.env
+config/.env
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+.Python
+# Virtual environment
+venv/
+env/
+ENV/
+# Build artifacts (PyInstaller / PyArmor — used for client delivery only)
+build/
+dist/
+*.spec
+protected_dist/
+pyarmor_runtime_*/
+# Packaged deliverables
+*.zip
+# Logs
+logs/*.log
+# Debug/test screenshots that may contain personal info
+tests/*.png
+# OS files
+.DS_Store
+Thumbs.db
+# Editor settings
+.vscode/
+.idea/
